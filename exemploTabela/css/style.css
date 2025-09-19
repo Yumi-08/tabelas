@@ -1,0 +1,29 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+th,td{
+    padding: 10px;
+    border: 1px black solid;
+}
+table{
+     border-collapse: collapse;
+}
+th:nth-child(2){
+background-color: black;
+color: white;
+}
+.td-nome{
+    background-color: rgb(100, 36, 5);
+    color: white;
+}
+.td-sobrenome{
+    background-color: blue;
+    color: white;
+}
+.td-endereco{
+    background-color: rgb(238, 88, 255);
+    color: white;
+
+}
